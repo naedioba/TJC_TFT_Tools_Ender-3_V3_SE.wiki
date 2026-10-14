@@ -1,0 +1,1 @@
+TJC TFT Tool · © 2026 Mamadou Bâ Neige · GNU GPL v3 · Based on the work of / D'après les travaux de **Clark Scheff** & **Max Zuidberg** · Not affiliated with Creality, TJC or Nextion / Non affilié à Creality, TJC ou Nextion

@@ -1,0 +1,26 @@
+### 🇬🇧 English
+- [[Home]]
+- [[Installation]]
+- [[Quick Start]]
+- [[Editing Images]]
+- [[Command Line]]
+- [[Troubleshooting]]
+- [[FAQ]]
+- [[How It Works]]
+- [[Building from Source]]
+- [[Credits and License]]
+- [[Changelog]]
+
+### 🇫🇷 Français
+- [[Accueil]]
+- [[Installer]]
+- [[Démarrage rapide|Demarrage-rapide]]
+- [[Modifier les images|Modifier-les-images]]
+- [[Ligne de commande|Ligne-de-commande]]
+- [[Dépannage|Depannage]]
+- [[Questions fréquentes|Questions-frequentes]]
+- [[Fonctionnement technique|Fonctionnement-technique]]
+- [[Compiler depuis les sources|Compiler-depuis-les-sources]]
+- [[Crédits et licence|Credits-et-licence]]
+- [[Historique des versions|Historique-des-versions]]
+
